@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>SachiTech | Business Analyst Syllabus 2026 — Complete Roadmap</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&family=Space+Grotesk:wght@400;500;600&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --bg-light: #f5f7fb;
+      --surface-white: #ffffff;
+      --card-white: #ffffff;
+      --border-soft: #e4e7ec;
+      --border-medium: #d0d5dd;
+      --primary-blue: #1e40af;
+      --primary-dark: #1e3a8a;
+      --accent-indigo: #4f46e5;
+      --accent-teal: #0d9488;
+      --accent-amber: #d97706;
+      --accent-rose: #e11d48;
+      --text-dark: #0f172a;
+      --text-muted: #334155;
+      --text-light: #475569;
+      --highlight-bg: #eef2ff;
+      --shadow-card: 0 1px 3px rgba(0,0,0,0.05), 0 1px 2px rgba(0,0,0,0.03);
+      --shadow-md: 0 4px 8px -2px rgba(0, 0, 0, 0.05);
+    }
+
+    body {
+      background: var(--bg-light);
+      color: var(--text-dark);
+      font-family: 'Inter', sans-serif;
+      line-height: 1.5;
+      scroll-behavior: smooth;
+    }
+
+    /* Header - professional, light, corporate */
+    .corp-header {
+      background: var(--surface-white);
+      border-bottom: 1px solid var(--border-soft);
+      box-shadow: 0 2px 6px rgba(0,0,0,0.02);
+      position: sticky;
+      top: 0;
+      z-index: 110;
+    }
+
+    .header-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.9rem 2rem;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .brand h1 {
+      font-size: 1.6rem;
+      font-weight: 800;
+      background: linear-gradient(135deg, var(--primary-blue), var(--accent-indigo));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .brand p {
+      font-size: 0.7rem;
+      color: var(--text-light);
+    }
+
+    .course-info {
+      text-align: right;
+    }
+
+    .course-info .main-title {
+      font-weight: 700;
+      font-size: 1.1rem;
+      color: var(--text-dark);
+    }
+
+    .course-info .tagline {
+      font-size: 0.7rem;
+      color: var(--accent-teal);
+      font-family: 'Fira Code', monospace;
+    }
+
+    .stats-badge {
+      display: flex;
+      gap: 1rem;
+    }
+
+    .stat-item {
+      background: #f8fafc;
+      padding: 0.3rem 0.9rem;
+      border-radius: 40px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      border: 1px solid var(--border-soft);
+    }
+
+    .stat-item strong {
+      color: var(--primary-blue);
+      margin-right: 4px;
+    }
+
+    /* faculty strip */
+    .faculty-strip {
+      background: #fafcff;
+      border-top: 1px solid var(--border-soft);
+      padding: 0.5rem 2rem;
+      display: flex;
+      gap: 2rem;
+      font-size: 0.75rem;
+      flex-wrap: wrap;
+    }
+
+    .faculty {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .avatar {
+      width: 28px;
+      height: 28px;
+      background: var(--accent-indigo);
+      border-radius: 28px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-weight: bold;
+      font-size: 0.7rem;
+    }
+
+    /* Layout */
+    .syllabus-container {
+      display: flex;
+      max-width: 1400px;
+      margin: 0 auto;
+      position: relative;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      width: 280px;
+      background: var(--surface-white);
+      border-right: 1px solid var(--border-soft);
+      position: sticky;
+      top: 90px;
+      height: calc(100vh - 90px);
+      overflow-y: auto;
+      padding: 1.5rem 1rem;
+    }
+
+    .sidebar-section {
+      margin-bottom: 2rem;
+    }
+
+    .sidebar-title {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-weight: 700;
+      color: var(--text-muted);
+      border-left: 3px solid var(--primary-blue);
+      padding-left: 0.6rem;
+      margin-bottom: 1rem;
+    }
+
+    .nav-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.3rem;
+    }
+
+    .nav-list a {
+      font-size: 0.8rem;
+      text-decoration: none;
+      color: var(--text-muted);
+      padding: 6px 10px;
+      border-radius: 8px;
+      transition: all 0.15s;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .nav-list a:hover, .nav-list a.active {
+      background: var(--highlight-bg);
+      color: var(--primary-blue);
+      font-weight: 500;
+    }
+
+    .dot-color {
+      width: 8px;
+      height: 8px;
+      border-radius: 10px;
+      background: #94a3b8;
+    }
+
+    .progress-track {
+      margin-bottom: 12px;
+    }
+
+    .progress-label {
+      font-size: 0.7rem;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .bar-bg {
+      background: var(--border-soft);
+      height: 4px;
+      border-radius: 4px;
+      margin-top: 4px;
+    }
+
+    .bar-fill {
+      height: 4px;
+      border-radius: 4px;
+    }
+
+    /* Main Content */
+    .main-content {
+      flex: 1;
+      background: var(--bg-light);
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(120deg, #ffffff 0%, #f5f7fb 100%);
+      padding: 2rem 2rem;
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .hero-badge {
+      background: #e0e7ff;
+      color: var(--primary-blue);
+      display: inline-block;
+      font-size: 0.7rem;
+      padding: 0.2rem 0.8rem;
+      border-radius: 30px;
+      margin-bottom: 0.8rem;
+    }
+
+    .hero h2 {
+      font-size: 1.9rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .hero p {
+      color: var(--text-light);
+      max-width: 650px;
+      margin-top: 0.5rem;
+    }
+
+    .topic-cloud {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-top: 1.2rem;
+    }
+
+    .topic-cloud span {
+      background: white;
+      border: 1px solid var(--border-soft);
+      padding: 0.2rem 0.9rem;
+      border-radius: 30px;
+      font-size: 0.7rem;
+      color: var(--text-muted);
+    }
+
+    /* Section Divider */
+    .phase-divider {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      padding: 0.8rem 1.8rem;
+      background: #ffffff;
+      border-top: 1px solid var(--border-soft);
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .phase-line {
+      flex: 1;
+      height: 1px;
+      background: var(--border-soft);
+    }
+
+    .phase-label {
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--primary-blue);
+      background: #eef2ff;
+      padding: 0.2rem 1rem;
+      border-radius: 30px;
+    }
+
+    /* Track layout */
+    .track {
+      display: grid;
+      grid-template-columns: 210px 1fr;
+      border-bottom: 1px solid var(--border-soft);
+      background: white;
+      margin-bottom: 2px;
+    }
+
+    .track-header {
+      background: #fefefe;
+      padding: 1.2rem 1rem;
+      border-right: 1px solid var(--border-soft);
+    }
+
+    .track-num {
+      font-size: 2rem;
+      font-weight: 800;
+      color: #cbd5e1;
+      line-height: 1;
+    }
+
+    .track-icon {
+      font-size: 1.3rem;
+      margin: 5px 0;
+    }
+
+    .track-name {
+      font-weight: 700;
+      font-size: 1rem;
+      margin: 5px 0;
+    }
+
+    .track-duration {
+      font-size: 0.65rem;
+      color: var(--text-light);
+    }
+
+    .track-tag {
+      display: inline-block;
+      font-size: 0.6rem;
+      border: 1px solid var(--border-medium);
+      padding: 2px 6px;
+      border-radius: 12px;
+      margin-top: 8px;
+    }
+
+    .track-cards {
+      padding: 1rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+      gap: 1rem;
+      background: #fafcff;
+    }
+
+    .card {
+      background: var(--card-white);
+      border: 1px solid var(--border-soft);
+      border-radius: 14px;
+      padding: 0.9rem;
+      transition: all 0.2s;
+      box-shadow: var(--shadow-card);
+    }
+
+    .card:hover {
+      border-color: var(--border-medium);
+      box-shadow: var(--shadow-md);
+    }
+
+    .card-label {
+      font-size: 0.6rem;
+      text-transform: uppercase;
+      font-weight: 700;
+      background: #f1f5f9;
+      display: inline-block;
+      padding: 0.15rem 0.6rem;
+      border-radius: 20px;
+      margin-bottom: 8px;
+      color: var(--text-muted);
+    }
+
+    .card-title {
+      font-weight: 700;
+      font-size: 0.85rem;
+      margin-bottom: 6px;
+    }
+
+    .card-list {
+      list-style: none;
+      font-size: 0.72rem;
+      color: var(--text-light);
+    }
+
+    .card-list li {
+      padding-left: 1rem;
+      position: relative;
+      margin-bottom: 4px;
+    }
+
+    .card-list li::before {
+      content: "▹";
+      position: absolute;
+      left: 0;
+      color: var(--accent-indigo);
+      font-size: 0.65rem;
+    }
+
+    .highlight-card {
+      background: #fffbeb;
+      border-left: 3px solid var(--accent-amber);
+    }
+
+    .tools-card {
+      background: #f0fdf4;
+      border-left: 3px solid var(--accent-teal);
+    }
+
+    /* Track color accents */
+    .track-ba .track-header { border-left: 3px solid var(--primary-blue); }
+    .track-fund .track-header { border-left: 3px solid var(--accent-teal); }
+    .track-req .track-header { border-left: 3px solid #7c3aed; }
+    .track-process .track-header { border-left: 3px solid #d97706; }
+    .track-data .track-header { border-left: 3px solid #0891b2; }
+    .track-tools .track-header { border-left: 3px solid #059669; }
+    .track-stats .track-header { border-left: 3px solid #4f46e5; }
+    .track-advanced .track-header { border-left: 3px solid #db2777; }
+    .track-career .track-header { border-left: 3px solid #0d9488; }
+
+    footer {
+      border-top: 1px solid var(--border-soft);
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.7rem;
+      color: var(--text-light);
+      background: white;
+    }
+
+    /* responsive */
+    .menu-toggle {
+      display: none;
+      background: var(--primary-blue);
+      border: none;
+      padding: 6px 12px;
+      border-radius: 30px;
+      color: white;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.3);
+      z-index: 95;
+    }
+
+    @media (max-width: 860px) {
+      .syllabus-container { display: block; }
+      .sidebar {
+        position: fixed;
+        left: -300px;
+        top: 0;
+        height: 100vh;
+        z-index: 200;
+        background: white;
+        transition: left 0.2s;
+      }
+      .sidebar.open { left: 0; }
+      .menu-toggle { display: block; }
+      .overlay.show { display: block; }
+      .track { grid-template-columns: 1fr; }
+      .track-header {
+        border-right: none;
+        border-bottom: 1px solid var(--border-soft);
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+      }
+      .track-num { display: none; }
+      .track-cards { grid-template-columns: 1fr; }
+      .header-container { flex-direction: column; align-items: flex-start; }
+      .stats-badge { width: 100%; justify-content: space-between; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="overlay" id="overlay"></div>
+<header class="corp-header">
+  <div class="header-container">
+    <div class="brand">
+      <h1>SachiTech</h1>
+      <p>Institute of Technology</p>
+    </div>
+    <div class="course-info">
+      <div class="main-title">Business Analyst — Complete Syllabus 2026</div>
+      <div class="tagline">updated · industry aligned · from foundation to advanced analytics</div>
+    </div>
+    <div class="stats-badge">
+      <div class="stat-item"><strong>9</strong> Core Tracks</div>
+      <div class="stat-item"><strong>50+</strong> Modules</div>
+      <div class="stat-item"><strong>16w</strong> Program</div>
+    </div>
+    <button class="menu-toggle" id="menuToggle">☰ BA Menu</button>
+  </div>
+  <div class="faculty-strip">
+    <div class="faculty"><div class="avatar">ST</div> Sachin Thete — Program Director</div>
+    <div class="faculty"><div class="avatar">KP</div> Kunal Patil — Lead Business Analyst</div>
+    <div class="faculty">📊 10+ capstone projects · Placement ready</div>
+  </div>
+</header>
+
+<div class="syllabus-container">
+  <aside class="sidebar" id="sidebar">
+    <div style="margin-bottom: 1.2rem;">
+      <input type="text" id="searchBA" placeholder="🔍 Search topics (BRD, BPMN, SWOT, Power BI...)" style="width:100%; padding:8px 12px; border-radius:30px; border:1px solid var(--border-soft); font-size:0.75rem;">
+    </div>
+    <div class="sidebar-section">
+      <div class="sidebar-title">BA Syllabus Tracks</div>
+      <div class="nav-list" id="navList">
+        <a href="#introTrack"><span class="dot-color" style="background:#1e40af"></span>Intro to BA</a>
+        <a href="#businessFund"><span class="dot-color" style="background:#0d9488"></span>Business Fundamentals</a>
+        <a href="#reqTrack"><span class="dot-color" style="background:#7c3aed"></span>Requirement Analysis</a>
+        <a href="#processTrack"><span class="dot-color" style="background:#d97706"></span>Process Modeling</a>
+        <a href="#dataTrack"><span class="dot-color" style="background:#0891b2"></span>Data Analysis (🔥)</a>
+        <a href="#toolsTrack"><span class="dot-color" style="background:#059669"></span>Essential Tools</a>
+        <a href="#statsTrack"><span class="dot-color" style="background:#4f46e5"></span>Statistics & Analytics</a>
+        <a href="#baTechTrack"><span class="dot-color" style="background:#db2777"></span>BA Techniques & AI</a>
+        <a href="#careerTrack"><span class="dot-color" style="background:#0d9488"></span>Career Roles</a>
+      </div>
+    </div>
+    <div class="sidebar-section">
+      <div class="sidebar-title">Learning Path</div>
+      <div id="progressSidebarBA"></div>
+    </div>
+    <div class="sidebar-section">
+      <div class="sidebar-title">Certification</div>
+      <div style="font-size:0.7rem;">✔️ SachiTech Certified BA<br>✔️ 5 real-world projects<br>✔️ Resume & interview prep</div>
+    </div>
+  </aside>
+
+  <main class="main-content">
+    <div class="hero">
+      <div class="hero-badge">Business Analyst 2026 — Updated Curriculum</div>
+      <h2>Bridge the gap between <span style="color: var(--primary-blue);">business goals</span> and <span style="color: var(--accent-teal);">data insights</span></h2>
+      <p>Complete roadmap: Requirements, Process Modeling, Data Analytics, SQL, Power BI, Statistics, AI in Business Analytics. Designed for aspiring BAs, Data & Product Analysts.</p>
+      <div class="topic-cloud">
+        <span>BRD/FRD</span><span>BPMN</span><span>SWOT</span><span>SQL</span><span>Power BI</span><span>Excel Advanced</span><span>Hypothesis Testing</span><span>Predictive Analytics</span>
+      </div>
+    </div>
+
+    <!-- Track 1: Introduction -->
+    <div class="phase-divider"><div class="phase-line"></div><div class="phase-label">Foundation · Role & Lifecycle</div><div class="phase-line"></div></div>
+    <section class="track track-ba" id="introTrack">
+      <div class="track-header"><div class="track-num">01</div><div class="track-icon">📌</div><div class="track-name">Intro to Business Analysis</div><div class="track-duration">1 week</div><div class="track-tag">Foundation</div></div>
+      <div class="track-cards">
+        <div class="card"><div class="card-title">What is a Business Analyst?</div><ul class="card-list"><li>Role, responsibilities & key competencies</li><li>Types: IT BA, Data BA, Functional BA</li><li>Business Analyst vs Data Analyst (comparison)</li><li>Business Analysis Lifecycle (Elicitation → Analysis → Validation)</li></ul></div>
+        <div class="card"><div class="card-title">Stakeholder Management</div><ul class="card-list"><li>Identifying stakeholders, RACI matrix</li><li>Communication & facilitation</li></ul></div>
+      </div>
+    </section>
+
+    <!-- Track 2: Business Fundamentals -->
+    <div class="phase-divider"><div class="phase-line"></div><div class="phase-label">Business Context</div><div class="phase-line"></div></div>
+    <section class="track track-fund" id="businessFund">
+      <div class="track-header"><div class="track-num">02</div><div class="track-name">Business & Management Basics</div><div class="track-duration">2 weeks</div><div class="track-tag">Core</div></div>
+      <div class="track-cards">
+        <div class="card"><div class="card-title">Business Fundamentals</div><ul class="card-list"><li>Basics of management, operations, finance & accounting (P&L, balance sheet)</li><li>Business models: B2B, B2C, SaaS, Marketplace</li><li>Economics fundamentals: supply/demand, market structures</li><li>Organizational structure: functional, matrix, flat</li></ul></div>
+      </div>
+    </section>
+
+    <!-- Track 3: Requirement gathering -->
+    <div class="phase-divider"><div class="phase-line"></div><div class="phase-label">Core BA Skill</div><div class="phase-line"></div></div>
+    <section class="track track-req" id="reqTrack">
+      <div class="track-header"><div class="track-num">03</div><div class="track-name">Requirement Elicitation & Documentation</div><div class="track-duration">3 weeks</div><div class="track-tag">Essential</div></div>
+      <div class="track-cards">
+        <div class="card"><div class="card-title">Elicitation Techniques</div><ul class="card-list"><li>Interviews, surveys, workshops, focus groups</li><li>Observation, prototyping, brainstorming</li><li>Requirement validation & prioritization (MoSCoW)</li></ul></div>
+        <div class="card"><div class="card-title">Documentation Standards</div><ul class="card-list"><li>BRD (Business Requirement Document)</li><li>FRD / FRS (Functional Requirement Spec)</li><li>Use Cases & User Stories (INVEST format)</li><li>Acceptance criteria & traceability matrix</li></ul></div>
+      </div>
+    </section>
+
+    <!-- Track 4: Business Process Modeling -->
+    <div class="phase-divider"><div class="phase-line"></div><div class="phase-label">Process Excellence</div><div class="phase-line"></div></div>
+    <section class="track track-process" id="processTrack">
+      <div class="track-header"><div class="track-num">04</div><div class="track-name">Business Process Modeling</div><div class="track-duration">2 weeks</div><div class="track-tag">BPMN</div></div>
+      <div class="track-cards">
+        <div class="card"><div class="card-title">Modeling Techniques</div><ul class="card-list"><li>Process Flowcharts, Swimlane diagrams</li><li>BPMN 2.0 (events, gateways, activities)</li><li>AS-IS vs TO-BE process analysis</li><li>Process improvement: Lean, Six Sigma basics</li></ul></div>
+      </div>
+    </section>
+
+    <!-- Track 5: Data Analysis (very important) -->
+    <div class="phase-divider"><div class="phase-line"></div><div class="phase-label">Data Analysis 🔥 · High Demand</div><div class="phase-line"></div></div>
+    <section class="track track-data" id="dataTrack">
+      <div class="track-header"><div class="track-num">05</div><div class="track-name">Data Analysis for BA</div><div class="track-duration">3 weeks</div><div class="track-tag">Core Analytics</div></div>
+      <div class="track-cards">
+        <div class="card"><div class="card-title">Data Cleaning & EDA</div><ul class="card-list"><li>Data profiling, handling missing values</li><li>Exploratory Data Analysis (EDA) with Excel/SQL</li><li>KPI identification & metrics analysis</li><li>Data storytelling & actionable insights</li></ul></div>
+        <div class="card"><div class="card-title">Reporting & Dashboards</div><ul class="card-list"><li>Building operational & strategic dashboards</li><li>Data visualization best practices</li><li>Ad-hoc analysis for business decisions</li></ul></div>
+      </div>
+    </section>
+
+    <!-- Track 6: Tools (Excel, SQL, Power BI, Python optional) -->
+    <div class="phase-divider"><div class="phase-line"></div><div class="phase-label">Must-Learn Tools</div><div class="phase-line"></div></div>
+    <section class="track track-tools" id="toolsTrack">
+      <div class="track-header"><div class="track-num">06</div><div class="track-name">Tools for Business Analyst</div><div class="track-duration">3 weeks</div><div class="track-tag">Hands-on</div></div>
+      <div class="track-cards">
+        <div class="card tools-card"><div class="card-label">Advanced Excel</div><div class="card-title">Excel for Business</div><ul class="card-list"><li>Pivot Tables, Power Query, advanced formulas (XLOOKUP, INDEX-MATCH)</li><li>What-If analysis, data validation, dashboards</li></ul></div>
+        <div class="card tools-card"><div class="card-label">SQL</div><div class="card-title">Structured Query Language</div><ul class="card-list"><li>Joins, aggregations, subqueries, window functions</li><li>Writing business queries for reporting</li></ul></div>
+        <div class="card tools-card"><div class="card-label">Power BI / Tableau</div><div class="card-title">Data Visualization</div><ul class="card-list"><li>Connecting data, DAX measures, interactive dashboards</li><li>Publishing & sharing insights</li></ul></div>
+        <div class="card"><div class="card-label">Python (optional)</div><div class="card-title">Pandas & analysis</div><ul class="card-list"><li>Basic data manipulation, automation of reports</li></ul></div>
+        <div class="card"><div class="card-label">JIRA / Confluence</div><div class="card-title">Project tracking & documentation</div><ul class="card-list"><li>User story mapping, agile boards, requirement traceability</li></ul></div>
+      </div>
+    </section>
+
+    <!-- Track 7: Statistics & Analytics Basics -->
+    <div class="phase-divider"><div class="phase-line"></div><div class="phase-label">Analytics Backbone</div><div class="phase-line"></div></div>
+    <section class="track track-stats" id="statsTrack">
+      <div class="track-header"><div class="track-num">07</div><div class="track-name">Statistics & Analytics</div><div class="track-duration">2 weeks</div><div class="track-tag">Quantitative</div></div>
+      <div class="track-cards">
+        <div class="card"><div class="card-title">Descriptive & Probability</div><ul class="card-list"><li>Mean, median, variance, percentiles</li><li>Probability basics, conditional probability</li><li>Hypothesis testing, p-value, t-test, chi-square</li><li>Regression analysis (linear, logistic basics)</li><li>Forecasting & trend analysis</li></ul></div>
+      </div>
+    </section>
+
+    <!-- Track 8: BA Techniques & Advanced Topics -->
+    <div class="phase-divider"><div class="phase-line"></div><div class="phase-label">Strategic & Advanced BA</div><div class="phase-line"></div></div>
+    <section class="track track-baTech" id="baTechTrack">
+      <div class="track-header"><div class="track-num">08</div><div class="track-name">BA Frameworks & AI Analytics</div><div class="track-duration">2 weeks</div><div class="track-tag">Strategy</div></div>
+      <div class="track-cards">
+        <div class="card"><div class="card-title">Analysis Techniques</div><ul class="card-list"><li>SWOT, PESTLE, MOST, CATWOE, GAP Analysis</li><li>Root cause analysis, 5 Whys, Fishbone diagram</li></ul></div>
+        <div class="card highlight-card"><div class="card-title">AI & Advanced Analytics</div><ul class="card-list"><li>Machine Learning basics for BA (regression, clustering)</li><li>AI in Business Analytics (predictive models)</li><li>Automation tools (RPA, Power Automate)</li><li>Big Data concepts (Hadoop, cloud analytics)</li><li>Predictive analytics in decision making</li></ul></div>
+      </div>
+    </section>
+
+    <!-- Track 9: Career Roles -->
+    <div class="phase-divider"><div class="phase-line"></div><div class="phase-label">Career Pathways</div><div class="phase-line"></div></div>
+    <section class="track track-career" id="careerTrack">
+      <div class="track-header"><div class="track-num">09</div><div class="track-name">Career & Job Roles</div><div class="track-duration">1 week</div><div class="track-tag">Placement</div></div>
+      <div class="track-cards">
+        <div class="card"><div class="card-title">Target Roles</div><ul class="card-list"><li>Business Analyst (IT/Product)</li><li>Data Analyst, BI Analyst</li><li>Product Analyst, Operations Analyst</li><li>Resume building, mock interviews, case studies</li></ul></div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <div>© 2026 SachiTech Institute — Business Analyst Complete Syllabus | Updated for 2026</div>
+  <div>Directed by Sachin Thete & Kunal Patil | sachitech.in/ba</div>
+</footer>
+
+<script>
+  // progress data for BA tracks (weeks estimation)
+  const baTracks = [
+    { name: "Intro to BA", weeks: 1, color: "#1e40af" },
+    { name: "Business Fundamentals", weeks: 2, color: "#0d9488" },
+    { name: "Requirement Analysis", weeks: 3, color: "#7c3aed" },
+    { name: "Process Modeling", weeks: 2, color: "#d97706" },
+    { name: "Data Analysis", weeks: 3, color: "#0891b2" },
+    { name: "Tools (Excel/SQL/PBI)", weeks: 3, color: "#059669" },
+    { name: "Statistics & Analytics", weeks: 2, color: "#4f46e5" },
+    { name: "BA Techniques & AI", weeks: 2, color: "#db2777" },
+    { name: "Career Roles", weeks: 1, color: "#0d9488" }
+  ];
+  const totalWeeks = baTracks.reduce((s,t)=>s+t.weeks,0);
+  const progressContainer = document.getElementById('progressSidebarBA');
+  baTracks.forEach(tr => {
+    const percent = Math.round((tr.weeks/totalWeeks)*100);
+    progressContainer.innerHTML += `<div class="progress-track"><div class="progress-label"><span>${tr.name}</span><span>${tr.weeks}w</span></div><div class="bar-bg"><div class="bar-fill" style="width:${percent}%; background:${tr.color}"></div></div></div>`;
+  });
+
+  // sidebar toggle mobile
+  const sidebar = document.getElementById('sidebar');
+  const menuToggle = document.getElementById('menuToggle');
+  const overlay = document.getElementById('overlay');
+  function closeSidebar() { sidebar.classList.remove('open'); overlay.classList.remove('show'); }
+  menuToggle.addEventListener('click', () => { sidebar.classList.toggle('open'); overlay.classList.toggle('show'); });
+  overlay.addEventListener('click', closeSidebar);
+  document.querySelectorAll('.nav-list a').forEach(link => link.addEventListener('click', () => { if(window.innerWidth <= 860) closeSidebar(); }));
+
+  // scroll spy active
+  const sections = document.querySelectorAll('.track');
+  const navLinks = document.querySelectorAll('.nav-list a');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if(entry.isIntersecting) {
+        const id = entry.target.getAttribute('id');
+        navLinks.forEach(link => link.classList.remove('active'));
+        const activeLink = document.querySelector(`.nav-list a[href="#${id}"]`);
+        if(activeLink) activeLink.classList.add('active');
+      }
+    });
+  }, { rootMargin: "-20% 0px -65% 0px", threshold: 0.3 });
+  sections.forEach(s => observer.observe(s));
+
+  // search highlight
+  const searchInput = document.getElementById('searchBA');
+  function removeHighlights() { document.querySelectorAll('mark').forEach(m => m.replaceWith(m.textContent)); }
+  function highlightElement(el, query) {
+    el.childNodes.forEach(node => {
+      if(node.nodeType === 3) {
+        const idx = node.textContent.toLowerCase().indexOf(query);
+        if(idx !== -1) {
+          const span = document.createElement('span');
+          span.innerHTML = node.textContent.substring(0,idx) + `<mark style="background:#fde68a; color:#0f172a; border-radius:3px;">${node.textContent.substring(idx, idx+query.length)}</mark>` + node.textContent.substring(idx+query.length);
+          node.replaceWith(span);
+        }
+      } else if(node.nodeType === 1 && !['MARK','SCRIPT','STYLE'].includes(node.tagName)) highlightElement(node, query);
+    });
+  }
+  searchInput.addEventListener('input', (e) => {
+    const q = e.target.value.trim().toLowerCase();
+    removeHighlights();
+    if(q.length < 2) return;
+    document.querySelectorAll('.card, .track-header, .hero p').forEach(el => highlightElement(el, q));
+  });
+</script>
+</body>
+</html>
